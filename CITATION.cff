@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this repository."
+type: software
+title: "Code and run outputs for \"System-Level Attribution of Detection-Gating Losses in Federated Automotive-Radar Perception\""
+version: 1.0.0
+license: MIT
+authors:
+- family-names: "Le"
+  given-names: "Thuan Van"
+  affiliation: "Phenikaa University"
+- family-names: "Dinh"
+  given-names: "Nam Van"
+  affiliation: "Phenikaa University"
+- family-names: "Nguyen"
+  given-names: "Ngoc-Thanh"
+  affiliation: "Phenikaa University"
+keywords:
+- federated learning
+- automotive radar
+- connected vehicles
+- missed detections
+- sample selection bias
+- inverse probability weighting

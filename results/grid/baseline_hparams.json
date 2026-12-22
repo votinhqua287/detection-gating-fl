@@ -1,0 +1,8 @@
+{
+ "fed_cb": 0.999,
+ "fed_ldam": 0.3,
+ "fed_la": 1.0,
+ "fed_gdro": 0.01,
+ "fed_focal": 1.0,
+ "ipw_trimmed": 0.95
+}
