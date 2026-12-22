@@ -1,0 +1,1201 @@
+contrast,metric,fold,value
+ready-blind,f1,0,2.186085377627869
+ready-blind,f1,1,0.1538571519850791
+ready-blind,f1,2,-0.4744410485609194
+ready-blind,f1,3,0.2223540183005639
+ready-blind,f1,4,0.5612274242683313
+ready-blind,f1,5,0.04562766339797264
+ready-blind,bal,0,1.1401650332561175
+ready-blind,bal,1,0.03141526160493413
+ready-blind,bal,2,-0.20642362680276705
+ready-blind,bal,3,0.518498275784502
+ready-blind,bal,4,0.0860092513927384
+ready-blind,bal,5,0.243416616753656
+ready-blind,ped,0,3.242553191489371
+ready-blind,ped,1,-0.4335378323108472
+ready-blind,ped,2,2.426614481409004
+ready-blind,ped,3,5.057471264367834
+ready-blind,ped,4,2.263862332695986
+ready-blind,ped,5,-1.3951612903225836
+ready-blind,cyc,0,-0.4794007490636716
+ready-blind,cyc,1,-0.5070422535211279
+ready-blind,cyc,2,-2.8719723183391004
+ready-blind,cyc,3,-3.2081911262798535
+ready-blind,cyc,4,-2.3790849673202636
+ready-blind,cyc,5,0.49230769230769056
+ready-blind,car,0,0.6573426573426673
+ready-blind,car,1,1.0348258706467703
+ready-blind,car,2,-0.1739130434782652
+ready-blind,car,3,-0.2937853107344637
+ready-blind,car,4,0.3732503888024894
+ready-blind,car,5,1.633103448275861
+ready-blind,worst,0,2.9804446569447727
+ready-blind,worst,1,-0.5070422535211279
+ready-blind,worst,2,-2.8719723183391004
+ready-blind,worst,3,2.5786879029199863
+ready-blind,worst,4,-0.18235669028605628
+ready-blind,worst,5,0.49230769230769056
+ready-blind,exposure,0,6805.0
+ready-blind,exposure,1,8182.5999999999985
+ready-blind,exposure,2,6672.800000000003
+ready-blind,exposure,3,5017.399999999994
+ready-blind,exposure,4,8330.599999999999
+ready-blind,exposure,5,5623.199999999997
+ready-blind,updates,0,100.80000000000007
+ready-blind,updates,1,126.19999999999999
+ready-blind,updates,2,100.19999999999993
+ready-blind,updates,3,81.60000000000002
+ready-blind,updates,4,116.59999999999997
+ready-blind,updates,5,89.39999999999998
+ready-blind,unused_pct,0,-15.75
+ready-blind,unused_pct,1,-19.71875
+ready-blind,unused_pct,2,-15.65625
+ready-blind,unused_pct,3,-12.75
+ready-blind,unused_pct,4,-18.21875
+ready-blind,unused_pct,5,-13.96875
+ready-blind,empty,0,-1.0
+ready-blind,empty,1,-0.5999999999999996
+ready-blind,empty,2,-1.0
+ready-blind,empty,3,-1.4000000000000004
+ready-blind,empty,4,-1.2000000000000002
+ready-blind,empty,5,-1.4000000000000004
+ready-blind,vehicles,0,0.0
+ready-blind,vehicles,1,0.0
+ready-blind,vehicles,2,0.0
+ready-blind,vehicles,3,0.0
+ready-blind,vehicles,4,0.0
+ready-blind,vehicles,5,0.0
+ready-blind,steps,0,536.7999999999997
+ready-blind,steps,1,649.1999999999998
+ready-blind,steps,2,527.2000000000003
+ready-blind,steps,3,402.7999999999997
+ready-blind,steps,4,643.5999999999999
+ready-blind,steps,5,448.7999999999997
+total,f1,0,-7.827111672268693
+total,f1,1,-5.608030589011683
+total,f1,2,-2.5590987303710477
+total,f1,3,-2.117137394387157
+total,f1,4,-6.225439864891108
+total,f1,5,-6.695249739404467
+total,bal,0,-6.152214173586401
+total,bal,1,-4.662594026039045
+total,bal,2,-3.9328163571435155
+total,bal,3,-3.7507753004069784
+total,bal,4,-5.186031148084453
+total,bal,5,-7.726496296930108
+total,ped,0,-26.451063829787223
+total,ped,1,-16.58486707566462
+total,ped,2,-11.452054794520535
+total,ped,3,-13.13409961685825
+total,ped,4,-20.175908221797336
+total,ped,5,-8.016129032258057
+total,cyc,0,-1.6629213483146081
+total,cyc,1,2.915492957746479
+total,cyc,2,4.41522491349481
+total,cyc,3,4.450511945392485
+total,cyc,4,7.137254901960787
+total,cyc,5,-10.010256410256403
+total,car,0,9.657342657342653
+total,car,1,-0.31840796019901063
+total,car,2,-4.761619190404787
+total,car,3,-2.5687382297551835
+total,car,4,-2.519440124416789
+total,car,5,-5.153103448275857
+total,worst,0,-1.9712487050760998
+total,worst,1,2.915492957746479
+total,worst,2,4.41522491349481
+total,worst,3,-1.578596367345341
+total,worst,4,4.240692835451579
+total,worst,5,-7.27733664185277
+total,exposure,0,-72861.0
+total,exposure,1,-68720.79999999999
+total,exposure,2,-70582.6
+total,exposure,3,-78079.4
+total,exposure,4,-74938.4
+total,exposure,5,-74364.4
+total,updates,0,-121.60000000000002
+total,updates,1,-157.8
+total,updates,2,-133.0
+total,updates,3,-128.0
+total,updates,4,-146.8
+total,updates,5,-120.79999999999995
+total,unused_pct,0,19.0
+total,unused_pct,1,24.656250000000004
+total,unused_pct,2,20.78125
+total,unused_pct,3,20.000000000000004
+total,unused_pct,4,22.9375
+total,unused_pct,5,18.875
+total,empty,0,4.4
+total,empty,1,5.0
+total,empty,2,4.8
+total,empty,3,5.4
+total,empty,4,5.0
+total,empty,5,5.2
+volume,f1,0,-5.529295414190457
+volume,f1,1,-5.629107463277549
+volume,f1,2,-2.448162134573579
+volume,f1,3,-3.1922918338503834
+volume,f1,4,-6.510253333387581
+volume,f1,5,-1.7754910973978326
+volume,bal,0,-4.975539354262764
+volume,bal,1,-5.016867953405779
+volume,bal,2,-2.9971748191005076
+volume,bal,3,-3.9213887461185024
+volume,bal,4,-6.179207036566254
+volume,bal,5,-2.7333802990977674
+volume,ped,0,-7.353191489361691
+volume,ped,1,-8.098159509202446
+volume,ped,2,-4.320939334637956
+volume,ped,3,-1.1954022988505812
+volume,ped,4,-4.084130019120465
+volume,ped,5,8.338709677419345
+volume,cyc,0,-3.9999999999999964
+volume,cyc,1,-4.352112676056338
+volume,cyc,2,1.3564013840830451
+volume,cyc,3,-3.7815699658703075
+volume,cyc,4,-5.98692810457516
+volume,cyc,5,-12.533333333333328
+volume,car,0,-3.5734265734265733
+volume,car,1,-2.6003316749585252
+volume,car,2,-6.026986506746624
+volume,car,3,-6.787193973634658
+volume,car,4,-8.466562986003098
+volume,car,5,-4.0055172413792945
+volume,worst,0,-4.159757749621482
+volume,worst,1,-4.352112676056338
+volume,worst,2,1.3564013840830451
+volume,worst,3,-2.1818419572921197
+volume,worst,4,-5.802221972281579
+volume,worst,5,-9.800413564929695
+volume,exposure,0,-73041.4
+volume,exposure,1,-67471.0
+volume,exposure,2,-70494.6
+volume,exposure,3,-78020.2
+volume,exposure,4,-74597.20000000001
+volume,exposure,5,-73478.4
+volume,updates,0,-118.0
+volume,updates,1,-146.40000000000003
+volume,updates,2,-124.80000000000001
+volume,updates,3,-120.0
+volume,updates,4,-128.39999999999998
+volume,updates,5,-114.39999999999998
+volume,unused_pct,0,18.4375
+volume,unused_pct,1,22.875000000000004
+volume,unused_pct,2,19.5
+volume,unused_pct,3,18.750000000000004
+volume,unused_pct,4,20.0625
+volume,unused_pct,5,17.875
+volume,empty,0,5.4
+volume,empty,1,6.0
+volume,empty,2,5.8
+volume,empty,3,6.0
+volume,empty,4,6.2
+volume,empty,5,6.0
+selection,f1,0,-2.2978162580782353
+selection,f1,1,0.021076874265865797
+selection,f1,2,-0.11093659579746884
+selection,f1,3,1.0751544394632262
+selection,f1,4,0.2848134684964734
+selection,f1,5,-4.919758642006634
+selection,bal,0,-1.1766748193236367
+selection,bal,1,0.3542739273667337
+selection,bal,2,-0.9356415380430079
+selection,bal,3,0.17061344571152404
+selection,bal,4,0.9931758884818009
+selection,bal,5,-4.993115997832341
+selection,ped,0,-19.097872340425532
+selection,ped,1,-8.486707566462172
+selection,ped,2,-7.131115459882579
+selection,ped,3,-11.93869731800767
+selection,ped,4,-16.09177820267687
+selection,ped,5,-16.354838709677402
+selection,cyc,0,2.3370786516853883
+selection,cyc,1,7.267605633802817
+selection,cyc,2,3.0588235294117645
+selection,cyc,3,8.232081911262792
+selection,cyc,4,13.124183006535947
+selection,cyc,5,2.5230769230769248
+selection,car,0,13.230769230769226
+selection,car,1,2.2819237147595146
+selection,car,2,1.2653673163418375
+selection,car,3,4.218455743879474
+selection,car,4,5.947122861586308
+selection,car,5,-1.1475862068965625
+selection,worst,0,2.1885090445453823
+selection,worst,1,7.267605633802817
+selection,worst,2,3.0588235294117645
+selection,worst,3,0.6032455899467788
+selection,worst,4,10.042914807733158
+selection,worst,5,2.5230769230769248
+selection,exposure,0,180.40000000000146
+selection,exposure,1,-1249.800000000003
+selection,exposure,2,-88.0
+selection,exposure,3,-59.19999999999709
+selection,exposure,4,-341.1999999999971
+selection,exposure,5,-886.0
+selection,updates,0,-3.6000000000000227
+selection,updates,1,-11.399999999999977
+selection,updates,2,-8.199999999999989
+selection,updates,3,-8.0
+selection,updates,4,-18.400000000000034
+selection,updates,5,-6.399999999999977
+selection,unused_pct,0,0.5625
+selection,unused_pct,1,1.78125
+selection,unused_pct,2,1.28125
+selection,unused_pct,3,1.25
+selection,unused_pct,4,2.875
+selection,unused_pct,5,1.0
+selection,empty,0,-1.0
+selection,empty,1,-1.0
+selection,empty,2,-1.0
+selection,empty,3,-0.5999999999999996
+selection,empty,4,-1.2000000000000002
+selection,empty,5,-0.7999999999999998
+volume-selection,f1,0,-3.231479156112222
+volume-selection,f1,1,-5.650184337543415
+volume-selection,f1,2,-2.33722553877611
+volume-selection,f1,3,-4.26744627331361
+volume-selection,f1,4,-6.7950668018840545
+volume-selection,f1,5,3.1442675446088018
+volume-selection,bal,0,-3.7988645349391277
+volume-selection,bal,1,-5.371141880772512
+volume-selection,bal,2,-2.0615332810574998
+volume-selection,bal,3,-4.0920021918300264
+volume-selection,bal,4,-7.172382925048055
+volume-selection,bal,5,2.2597356987345734
+volume-selection,ped,0,11.74468085106384
+volume-selection,ped,1,0.38854805725972597
+volume-selection,ped,2,2.810176125244624
+volume-selection,ped,3,10.743295019157088
+volume-selection,ped,4,12.007648183556405
+volume-selection,ped,5,24.693548387096747
+volume-selection,cyc,0,-6.337078651685385
+volume-selection,cyc,1,-11.619718309859156
+volume-selection,cyc,2,-1.7024221453287192
+volume-selection,cyc,3,-12.0136518771331
+volume-selection,cyc,4,-19.111111111111107
+volume-selection,cyc,5,-15.056410256410253
+volume-selection,car,0,-16.8041958041958
+volume-selection,car,1,-4.88225538971804
+volume-selection,car,2,-7.292353823088462
+volume-selection,car,3,-11.005649717514132
+volume-selection,car,4,-14.413685847589406
+volume-selection,car,5,-2.857931034482732
+volume-selection,worst,0,-6.3482667941668645
+volume-selection,worst,1,-11.619718309859156
+volume-selection,worst,2,-1.7024221453287192
+volume-selection,worst,3,-2.7850875472388985
+volume-selection,worst,4,-15.845136780014737
+volume-selection,worst,5,-12.32349048800662
+volume-selection,exposure,0,-73221.79999999999
+volume-selection,exposure,1,-66221.19999999998
+volume-selection,exposure,2,-70406.6
+volume-selection,exposure,3,-77961.0
+volume-selection,exposure,4,-74256.0
+volume-selection,exposure,5,-72592.4
+volume-selection,updates,0,-114.39999999999998
+volume-selection,updates,1,-135.00000000000006
+volume-selection,updates,2,-116.60000000000002
+volume-selection,updates,3,-112.0
+volume-selection,updates,4,-109.99999999999994
+volume-selection,updates,5,-108.0
+volume-selection,unused_pct,0,17.875
+volume-selection,unused_pct,1,21.09375
+volume-selection,unused_pct,2,18.21875
+volume-selection,unused_pct,3,17.5
+volume-selection,unused_pct,4,17.1875
+volume-selection,unused_pct,5,16.874999999999996
+volume-selection,empty,0,6.4
+volume-selection,empty,1,7.0
+volume-selection,empty,2,6.8
+volume-selection,empty,3,6.6
+volume-selection,empty,4,7.4
+volume-selection,empty,5,6.8
+S1 total,f1,0,-5.069705453405845
+S1 total,f1,1,-2.576841293406872
+S1 total,f1,2,-2.2764318781893635
+S1 total,f1,3,-3.6371926861489
+S1 total,f1,4,-5.827786231993841
+S1 total,f1,5,-4.414700729647592
+S1 total,bal,0,-4.100980900789658
+S1 total,bal,1,-1.8908249252694844
+S1 total,bal,2,-3.1621681152191954
+S1 total,bal,3,-4.557537496524937
+S1 total,bal,4,-4.647597258377935
+S1 total,bal,5,-6.217597140222274
+S1 total,ped,0,-7.591489361702109
+S1 total,ped,1,-6.535787321063395
+S1 total,ped,2,-3.0606653620352233
+S1 total,ped,3,-7.632183908045974
+S1 total,ped,4,-11.67112810707458
+S1 total,ped,5,2.774193548387089
+S1 total,cyc,0,-3.340823970037455
+S1 total,cyc,1,1.8450704225352093
+S1 total,cyc,2,1.5501730103806228
+S1 total,cyc,3,-0.5187713310580193
+S1 total,cyc,4,2.3006535947712408
+S1 total,cyc,5,-12.389743589743585
+S1 total,car,0,-1.3706293706293735
+S1 total,car,1,-0.9817578772802591
+S1 total,car,2,-7.976011994003002
+S1 total,car,3,-5.52165725047081
+S1 total,car,4,-4.572317262830481
+S1 total,car,5,-9.03724137931033
+S1 total,worst,0,-3.346688979201531
+S1 total,worst,1,1.8450704225352093
+S1 total,worst,2,1.5501730103806228
+S1 total,worst,3,1.0809566775201684
+S1 total,worst,4,-1.1510766193029163
+S1 total,worst,5,-9.656823821339952
+S1 total,exposure,0,-66385.79999999999
+S1 total,exposure,1,-62756.99999999999
+S1 total,exposure,2,-65436.200000000004
+S1 total,exposure,3,-70538.4
+S1 total,exposure,4,-67455.8
+S1 total,exposure,5,-68259.0
+S1 total,updates,0,-97.19999999999999
+S1 total,updates,1,-122.60000000000002
+S1 total,updates,2,-107.0
+S1 total,updates,3,-93.39999999999998
+S1 total,updates,4,-114.60000000000002
+S1 total,updates,5,-98.0
+S1 total,unused_pct,0,15.187500000000002
+S1 total,unused_pct,1,19.15625
+S1 total,unused_pct,2,16.71875
+S1 total,unused_pct,3,14.593750000000004
+S1 total,unused_pct,4,17.90625
+S1 total,unused_pct,5,15.312500000000004
+S1 total,empty,0,5.4
+S1 total,empty,1,6.0
+S1 total,empty,2,5.8
+S1 total,empty,3,5.8
+S1 total,empty,4,5.8
+S1 total,empty,5,6.6
+S1 volume,f1,0,-4.673534655985257
+S1 volume,f1,1,-6.331464541459383
+S1 volume,f1,2,-2.306776813066733
+S1 volume,f1,3,-3.0937731722349895
+S1 volume,f1,4,-4.992599266063763
+S1 volume,f1,5,-2.7091286611980507
+S1 volume,bal,0,-3.583881738364177
+S1 volume,bal,1,-5.101812719862195
+S1 volume,bal,2,-2.3750818947882024
+S1 volume,bal,3,-3.3480152257866393
+S1 volume,bal,4,-5.077904236209427
+S1 volume,bal,5,-2.9843766578249387
+S1 volume,ped,0,-2.374468085106372
+S1 volume,ped,1,-13.165644171779135
+S1 volume,ped,2,-0.6183953033267926
+S1 volume,ped,3,4.045977011494244
+S1 volume,ped,4,-4.971319311663478
+S1 volume,ped,5,0.75
+S1 volume,cyc,0,-5.78277153558053
+S1 volume,cyc,1,-0.408450704225352
+S1 volume,cyc,2,-0.8996539792387542
+S1 volume,cyc,3,-7.167235494880546
+S1 volume,cyc,4,-2.7973856209150334
+S1 volume,cyc,5,-6.276923076923072
+S1 volume,car,0,-2.594405594405586
+S1 volume,car,1,-1.7313432835820777
+S1 volume,car,2,-5.6071964017990865
+S1 volume,car,3,-6.922787193973647
+S1 volume,car,4,-7.465007776049774
+S1 volume,car,5,-3.4262068965517187
+S1 volume,worst,0,-3.8596860307594216
+S1 volume,worst,1,-0.408450704225352
+S1 volume,worst,2,-0.8996539792387542
+S1 volume,worst,3,-5.567507486302358
+S1 volume,worst,4,-2.6126794886214526
+S1 volume,worst,5,-3.5440033085194393
+S1 volume,exposure,0,-66056.79999999999
+S1 volume,exposure,1,-62393.2
+S1 volume,exposure,2,-65217.40000000001
+S1 volume,exposure,3,-70477.79999999999
+S1 volume,exposure,4,-67191.6
+S1 volume,exposure,5,-67628.0
+S1 volume,updates,0,-96.60000000000002
+S1 volume,updates,1,-118.40000000000003
+S1 volume,updates,2,-101.20000000000005
+S1 volume,updates,3,-94.20000000000005
+S1 volume,updates,4,-109.0
+S1 volume,updates,5,-98.60000000000002
+S1 volume,unused_pct,0,15.093750000000002
+S1 volume,unused_pct,1,18.500000000000004
+S1 volume,unused_pct,2,15.812500000000002
+S1 volume,unused_pct,3,14.718750000000004
+S1 volume,unused_pct,4,17.03125
+S1 volume,unused_pct,5,15.406250000000007
+S1 volume,empty,0,6.4
+S1 volume,empty,1,6.2
+S1 volume,empty,2,7.199999999999999
+S1 volume,empty,3,6.4
+S1 volume,empty,4,6.6
+S1 volume,empty,5,7.0
+S1 selection,f1,0,-0.3961707974205879
+S1 selection,f1,1,3.7546232480525106
+S1 selection,f1,2,0.030344934877369667
+S1 selection,f1,3,-0.5434195139139106
+S1 selection,f1,4,-0.8351869659300775
+S1 selection,f1,5,-1.7055720684495412
+S1 selection,bal,0,-0.517099162425481
+S1 selection,bal,1,3.210987794592711
+S1 selection,bal,2,-0.787086220430993
+S1 selection,bal,3,-1.2095222707382973
+S1 selection,bal,4,0.4303069778314921
+S1 selection,bal,5,-3.2332204823973356
+S1 selection,ped,0,-5.217021276595737
+S1 selection,ped,1,6.62985685071574
+S1 selection,ped,2,-2.4422700587084307
+S1 selection,ped,3,-11.678160919540218
+S1 selection,ped,4,-6.699808795411101
+S1 selection,ped,5,2.024193548387089
+S1 selection,cyc,0,2.4419475655430745
+S1 selection,cyc,1,2.2535211267605613
+S1 selection,cyc,2,2.449826989619377
+S1 selection,cyc,3,6.648464163822527
+S1 selection,cyc,4,5.098039215686274
+S1 selection,cyc,5,-6.112820512820512
+S1 selection,car,0,1.2237762237762126
+S1 selection,car,1,0.7495854063018186
+S1 selection,car,2,-2.368815592203916
+S1 selection,car,3,1.4011299435028377
+S1 selection,car,4,2.892690513219293
+S1 selection,car,5,-5.611034482758612
+S1 selection,worst,0,0.5129970515578908
+S1 selection,worst,1,2.2535211267605613
+S1 selection,worst,2,2.449826989619377
+S1 selection,worst,3,6.648464163822527
+S1 selection,worst,4,1.4616028693185363
+S1 selection,worst,5,-6.112820512820512
+S1 selection,exposure,0,-329.0
+S1 selection,exposure,1,-363.79999999999563
+S1 selection,exposure,2,-218.79999999999563
+S1 selection,exposure,3,-60.599999999998545
+S1 selection,exposure,4,-264.1999999999971
+S1 selection,exposure,5,-631.0
+S1 selection,updates,0,-0.5999999999999659
+S1 selection,updates,1,-4.199999999999989
+S1 selection,updates,2,-5.7999999999999545
+S1 selection,updates,3,0.8000000000000682
+S1 selection,updates,4,-5.600000000000023
+S1 selection,updates,5,0.6000000000000227
+S1 selection,unused_pct,0,0.09375
+S1 selection,unused_pct,1,0.6562499999999964
+S1 selection,unused_pct,2,0.90625
+S1 selection,unused_pct,3,-0.125
+S1 selection,unused_pct,4,0.875
+S1 selection,unused_pct,5,-0.09375000000000355
+S1 selection,empty,0,-1.0
+S1 selection,empty,1,-0.20000000000000018
+S1 selection,empty,2,-1.3999999999999995
+S1 selection,empty,3,-0.6000000000000005
+S1 selection,empty,4,-0.7999999999999998
+S1 selection,empty,5,-0.40000000000000036
+S1 selection,vehicles,0,-0.1999999999999993
+S1 selection,vehicles,1,0.40000000000000213
+S1 selection,vehicles,2,0.0
+S1 selection,vehicles,3,-0.20000000000000284
+S1 selection,vehicles,4,0.20000000000000284
+S1 selection,vehicles,5,0.1999999999999993
+S1 selection,steps,0,-20.40000000000009
+S1 selection,steps,1,-27.59999999999991
+S1 selection,steps,2,-26.40000000000009
+S1 selection,steps,3,-7.599999999999909
+S1 selection,steps,4,-18.0
+S1 selection,steps,5,-46.79999999999973
+S1 volume-selection,f1,0,-4.277363858564669
+S1 volume-selection,f1,1,-10.086087789511893
+S1 volume-selection,f1,2,-2.337121747944103
+S1 volume-selection,f1,3,-2.550353658321079
+S1 volume-selection,f1,4,-4.157412300133686
+S1 volume-selection,f1,5,-1.0035565927485095
+S1 volume-selection,bal,0,-3.0667825759386957
+S1 volume-selection,bal,1,-8.312800514454906
+S1 volume-selection,bal,2,-1.5879956743572095
+S1 volume-selection,bal,3,-2.138492955048342
+S1 volume-selection,bal,4,-5.508211214040919
+S1 volume-selection,bal,5,0.24884382457239695
+S1 volume-selection,ped,0,2.8425531914893654
+S1 volume-selection,ped,1,-19.795501022494875
+S1 volume-selection,ped,2,1.8238747553816381
+S1 volume-selection,ped,3,15.724137931034463
+S1 volume-selection,ped,4,1.728489483747623
+S1 volume-selection,ped,5,-1.274193548387089
+S1 volume-selection,cyc,0,-8.224719101123604
+S1 volume-selection,cyc,1,-2.6619718309859133
+S1 volume-selection,cyc,2,-3.3494809688581313
+S1 volume-selection,cyc,3,-13.815699658703073
+S1 volume-selection,cyc,4,-7.895424836601308
+S1 volume-selection,cyc,5,-0.16410256410255997
+S1 volume-selection,car,0,-3.818181818181799
+S1 volume-selection,car,1,-2.4809286898838963
+S1 volume-selection,car,2,-3.2383808095951707
+S1 volume-selection,car,3,-8.323917137476485
+S1 volume-selection,car,4,-10.357698289269067
+S1 volume-selection,car,5,2.184827586206893
+S1 volume-selection,worst,0,-4.372683082317312
+S1 volume-selection,worst,1,-2.6619718309859133
+S1 volume-selection,worst,2,-3.3494809688581313
+S1 volume-selection,worst,3,-12.215971650124885
+S1 volume-selection,worst,4,-4.074282357939989
+S1 volume-selection,worst,5,2.568817204301073
+S1 volume-selection,exposure,0,-65727.79999999999
+S1 volume-selection,exposure,1,-62029.4
+S1 volume-selection,exposure,2,-64998.60000000001
+S1 volume-selection,exposure,3,-70417.2
+S1 volume-selection,exposure,4,-66927.40000000001
+S1 volume-selection,exposure,5,-66997.0
+S1 volume-selection,updates,0,-96.00000000000006
+S1 volume-selection,updates,1,-114.20000000000005
+S1 volume-selection,updates,2,-95.40000000000009
+S1 volume-selection,updates,3,-95.00000000000011
+S1 volume-selection,updates,4,-103.39999999999998
+S1 volume-selection,updates,5,-99.20000000000005
+S1 volume-selection,unused_pct,0,15.0
+S1 volume-selection,unused_pct,1,17.843750000000004
+S1 volume-selection,unused_pct,2,14.90625
+S1 volume-selection,unused_pct,3,14.843750000000004
+S1 volume-selection,unused_pct,4,16.15625
+S1 volume-selection,unused_pct,5,15.500000000000007
+S1 volume-selection,empty,0,7.4
+S1 volume-selection,empty,1,6.4
+S1 volume-selection,empty,2,8.599999999999998
+S1 volume-selection,empty,3,7.000000000000001
+S1 volume-selection,empty,4,7.3999999999999995
+S1 volume-selection,empty,5,7.4
+selection default-S1,f1,0,-1.9016454606576474
+selection default-S1,f1,1,-3.733546373786645
+selection default-S1,f1,2,-0.1412815306748385
+selection default-S1,f1,3,1.6185739533771368
+selection default-S1,f1,4,1.1200004344265508
+selection default-S1,f1,5,-3.214186573557093
+selection default-S1,bal,0,-0.6595756568981557
+selection default-S1,bal,1,-2.8567138672259773
+selection default-S1,bal,2,-0.1485553176120149
+selection default-S1,bal,3,1.3801357164498214
+selection default-S1,bal,4,0.5628689106503089
+selection default-S1,bal,5,-1.759895515435005
+selection default-S1,ped,0,-13.880851063829795
+selection default-S1,ped,1,-15.116564417177912
+selection default-S1,ped,2,-4.688845401174149
+selection default-S1,ped,3,-0.26053639846745114
+selection default-S1,ped,4,-9.39196940726577
+selection default-S1,ped,5,-18.37903225806449
+selection default-S1,cyc,0,-0.10486891385768615
+selection default-S1,cyc,1,5.014084507042256
+selection default-S1,cyc,2,0.6089965397923875
+selection default-S1,cyc,3,1.5836177474402655
+selection default-S1,cyc,4,8.026143790849673
+selection default-S1,cyc,5,8.635897435897437
+selection default-S1,car,0,12.006993006993014
+selection default-S1,car,1,1.532338308457696
+selection default-S1,car,2,3.6341829085457533
+selection default-S1,car,3,2.8173258003766364
+selection default-S1,car,4,3.0544323483670155
+selection default-S1,car,5,4.463448275862049
+selection default-S1,worst,0,1.6755119929874915
+selection default-S1,worst,1,5.014084507042256
+selection default-S1,worst,2,0.6089965397923875
+selection default-S1,worst,3,-6.045218573875748
+selection default-S1,worst,4,8.581311938414622
+selection default-S1,worst,5,8.635897435897437
+selection default-S1,exposure,0,509.40000000000146
+selection default-S1,exposure,1,-886.0000000000073
+selection default-S1,exposure,2,130.79999999999563
+selection default-S1,exposure,3,1.4000000000014552
+selection default-S1,exposure,4,-77.0
+selection default-S1,exposure,5,-255.0
+selection default-S1,updates,0,-3.000000000000057
+selection default-S1,updates,1,-7.199999999999989
+selection default-S1,updates,2,-2.400000000000034
+selection default-S1,updates,3,-8.800000000000068
+selection default-S1,updates,4,-12.800000000000011
+selection default-S1,updates,5,-7.0
+selection default-S1,unused_pct,0,0.46875
+selection default-S1,unused_pct,1,1.1250000000000036
+selection default-S1,unused_pct,2,0.375
+selection default-S1,unused_pct,3,1.375
+selection default-S1,unused_pct,4,2.0
+selection default-S1,unused_pct,5,1.0937500000000036
+selection default-S1,empty,0,0.0
+selection default-S1,empty,1,-0.7999999999999998
+selection default-S1,empty,2,0.39999999999999947
+selection default-S1,empty,3,8.881784197001252e-16
+selection default-S1,empty,4,-0.40000000000000036
+selection default-S1,empty,5,-0.39999999999999947
+volume default-S1,f1,0,-0.8557607582052
+volume default-S1,f1,1,0.7023570781818336
+volume default-S1,f1,2,-0.14138532150684568
+volume default-S1,f1,3,-0.09851866161539391
+volume default-S1,f1,4,-1.517654067323818
+volume default-S1,f1,5,0.9336375638002181
+volume default-S1,bal,0,-1.3916576158985876
+volume default-S1,bal,1,0.08494476645641669
+volume default-S1,bal,2,-0.6220929243123052
+volume default-S1,bal,3,-0.5733735203318631
+volume default-S1,bal,4,-1.1013028003568266
+volume default-S1,bal,5,0.2509963587271713
+volume default-S1,ped,0,-4.9787234042553195
+volume default-S1,ped,1,5.067484662576689
+volume default-S1,ped,2,-3.702544031311163
+volume default-S1,ped,3,-5.241379310344826
+volume default-S1,ped,4,0.8871892925430132
+volume default-S1,ped,5,7.588709677419345
+volume default-S1,cyc,0,1.7827715355805331
+volume default-S1,cyc,1,-3.943661971830986
+volume default-S1,cyc,2,2.2560553633217992
+volume default-S1,cyc,3,3.3856655290102387
+volume default-S1,cyc,4,-3.1895424836601265
+volume default-S1,cyc,5,-6.2564102564102555
+volume default-S1,car,0,-0.9790209790209872
+volume default-S1,car,1,-0.8689883913764476
+volume default-S1,car,2,-0.41979010494753766
+volume default-S1,car,3,0.1355932203389898
+volume default-S1,car,4,-1.0015552099533238
+volume default-S1,car,5,-0.5793103448275758
+volume default-S1,worst,0,-0.3000717188620605
+volume default-S1,worst,1,-3.943661971830986
+volume default-S1,worst,2,2.2560553633217992
+volume default-S1,worst,3,3.3856655290102387
+volume default-S1,worst,4,-3.1895424836601265
+volume default-S1,worst,5,-6.2564102564102555
+volume default-S1,exposure,0,-6984.5999999999985
+volume default-S1,exposure,1,-5077.799999999996
+volume default-S1,exposure,2,-5277.199999999997
+volume default-S1,exposure,3,-7542.4000000000015
+volume default-S1,exposure,4,-7405.5999999999985
+volume default-S1,exposure,5,-5850.399999999994
+volume default-S1,updates,0,-21.399999999999977
+volume default-S1,updates,1,-28.0
+volume default-S1,updates,2,-23.599999999999966
+volume default-S1,updates,3,-25.799999999999955
+volume default-S1,updates,4,-19.399999999999977
+volume default-S1,updates,5,-15.799999999999955
+volume default-S1,unused_pct,0,3.34375
+volume default-S1,unused_pct,1,4.375
+volume default-S1,unused_pct,2,3.6875
+volume default-S1,unused_pct,3,4.03125
+volume default-S1,unused_pct,4,3.03125
+volume default-S1,unused_pct,5,2.468749999999993
+volume default-S1,empty,0,-1.0
+volume default-S1,empty,1,-0.20000000000000018
+volume default-S1,empty,2,-1.3999999999999995
+volume default-S1,empty,3,-0.40000000000000036
+volume default-S1,empty,4,-0.39999999999999947
+volume default-S1,empty,5,-1.0
+composition,f1,0,-0.5190646833227035
+composition,f1,1,-0.7142452684506679
+composition,f1,2,0.004564801123606799
+composition,f1,3,0.1782950595811741
+composition,f1,4,0.4204348098582855
+composition,f1,5,-3.595816042238731
+composition,bal,0,0.12432993202775577
+composition,bal,1,-0.7284771071531466
+composition,bal,2,-1.014851589366593
+composition,bal,3,-0.09702504949681412
+composition,bal,4,0.6859684458948223
+composition,bal,5,-3.768153123603625
+composition,ped,0,-11.557446808510647
+composition,ped,1,-2.5439672801635993
+composition,ped,2,-6.254403131115467
+composition,ped,3,-7.938697318007669
+composition,ped,4,-2.7151051625238978
+composition,ped,5,-9.862903225806448
+composition,cyc,0,6.531835205992506
+composition,cyc,1,1.605633802816902
+composition,cyc,2,4.59515570934256
+composition,cyc,3,5.802047781569957
+composition,cyc,4,6.614379084967322
+composition,cyc,5,1.6205128205128254
+composition,car,0,5.3986013986014
+composition,car,1,-1.2470978441127727
+composition,car,2,-1.385307346326826
+composition,car,3,1.8455743879472664
+composition,car,4,-1.8413685847589392
+composition,car,5,-3.062068965517227
+composition,worst,0,3.878364809945019
+composition,worst,1,1.605633802816902
+composition,worst,2,4.59515570934256
+composition,worst,3,-0.37676042524812736
+composition,worst,4,3.5331108861645326
+composition,worst,5,1.6205128205128254
+composition,exposure,0,0.0
+composition,exposure,1,0.0
+composition,exposure,2,0.0
+composition,exposure,3,0.0
+composition,exposure,4,0.0
+composition,exposure,5,0.0
+composition,updates,0,0.0
+composition,updates,1,0.0
+composition,updates,2,0.0
+composition,updates,3,0.0
+composition,updates,4,0.0
+composition,updates,5,0.0
+composition,unused_pct,0,0.0
+composition,unused_pct,1,0.0
+composition,unused_pct,2,0.0
+composition,unused_pct,3,0.0
+composition,unused_pct,4,0.0
+composition,unused_pct,5,0.0
+composition,empty,0,0.0
+composition,empty,1,0.0
+composition,empty,2,0.0
+composition,empty,3,0.0
+composition,empty,4,0.0
+composition,empty,5,0.0
+composition,vehicles,0,0.0
+composition,vehicles,1,0.0
+composition,vehicles,2,0.0
+composition,vehicles,3,0.0
+composition,vehicles,4,0.0
+composition,vehicles,5,0.0
+composition,steps,0,0.0
+composition,steps,1,0.0
+composition,steps,2,0.0
+composition,steps,3,0.0
+composition,steps,4,0.0
+composition,steps,5,0.0
+trace-fleet,f1,0,-1.7787515747555318
+trace-fleet,f1,1,0.7353221427165337
+trace-fleet,f1,2,-0.11550139692107564
+trace-fleet,f1,3,0.8968593798820521
+trace-fleet,f1,4,-0.13562134136181214
+trace-fleet,f1,5,-1.3239425997679035
+trace-fleet,bal,0,-1.3010047513513925
+trace-fleet,bal,1,1.0827510345198803
+trace-fleet,bal,2,0.07921005132358516
+trace-fleet,bal,3,0.26763849520833816
+trace-fleet,bal,4,0.30720744258697863
+trace-fleet,bal,5,-1.2249628742287157
+trace-fleet,ped,0,-7.5404255319148845
+trace-fleet,ped,1,-5.942740286298573
+trace-fleet,ped,2,-0.8767123287671126
+trace-fleet,ped,3,-4.0
+trace-fleet,ped,4,-13.376673040152973
+trace-fleet,ped,5,-6.491935483870954
+trace-fleet,cyc,0,-4.1947565543071175
+trace-fleet,cyc,1,5.661971830985915
+trace-fleet,cyc,2,-1.5363321799307958
+trace-fleet,cyc,3,2.430034129692835
+trace-fleet,cyc,4,6.509803921568626
+trace-fleet,cyc,5,0.9025641025640994
+trace-fleet,car,0,7.832167832167826
+trace-fleet,car,1,3.5290215588722873
+trace-fleet,car,2,2.6506746626686635
+trace-fleet,car,3,2.3728813559322077
+trace-fleet,car,4,7.7884914463452475
+trace-fleet,car,5,1.9144827586206645
+trace-fleet,worst,0,-1.6898557653996367
+trace-fleet,worst,1,5.661971830985915
+trace-fleet,worst,2,-1.5363321799307958
+trace-fleet,worst,3,0.9800060151949062
+trace-fleet,worst,4,6.509803921568626
+trace-fleet,worst,5,0.9025641025640994
+trace-fleet,exposure,0,180.40000000000146
+trace-fleet,exposure,1,-1249.800000000003
+trace-fleet,exposure,2,-88.0
+trace-fleet,exposure,3,-59.19999999999709
+trace-fleet,exposure,4,-341.1999999999971
+trace-fleet,exposure,5,-886.0
+trace-fleet,updates,0,-3.6000000000000227
+trace-fleet,updates,1,-11.399999999999977
+trace-fleet,updates,2,-8.199999999999989
+trace-fleet,updates,3,-8.0
+trace-fleet,updates,4,-18.400000000000034
+trace-fleet,updates,5,-6.399999999999977
+trace-fleet,unused_pct,0,0.5625
+trace-fleet,unused_pct,1,1.78125
+trace-fleet,unused_pct,2,1.28125
+trace-fleet,unused_pct,3,1.25
+trace-fleet,unused_pct,4,2.875
+trace-fleet,unused_pct,5,1.0
+trace-fleet,empty,0,-1.0
+trace-fleet,empty,1,-1.0
+trace-fleet,empty,2,-1.0
+trace-fleet,empty,3,-0.5999999999999996
+trace-fleet,empty,4,-1.2000000000000002
+trace-fleet,empty,5,-0.7999999999999998
+trace total,f1,0,-7.308046988945989
+trace total,f1,1,-4.893785320561015
+trace total,f1,2,-2.5636635314946545
+trace total,f1,3,-2.2954324539683313
+trace total,f1,4,-6.645874674749393
+trace total,f1,5,-3.099433697165736
+trace total,bal,0,-6.276544105614157
+trace total,bal,1,-3.9341169188858984
+trace total,bal,2,-2.9179647677769225
+trace total,bal,3,-3.6537502509101643
+trace total,bal,4,-5.871999593979275
+trace total,bal,5,-3.958343173326483
+trace total,ped,0,-14.893617021276576
+trace total,ped,1,-14.04089979550102
+trace total,ped,2,-5.197651663405068
+trace total,ped,3,-5.195402298850581
+trace total,ped,4,-17.460803059273438
+trace total,ped,5,1.8467741935483915
+trace total,cyc,0,-8.194756554307114
+trace total,cyc,1,1.309859154929577
+trace total,cyc,2,-0.17993079584775074
+trace total,cyc,3,-1.3515358361774723
+trace total,cyc,4,0.5228758169934657
+trace total,cyc,5,-11.630769230769229
+trace total,car,0,4.258741258741253
+trace total,car,1,0.9286898839137621
+trace total,car,2,-3.3763118440779607
+trace total,car,3,-4.41431261770245
+trace total,car,4,-0.67807153965785
+trace total,car,5,-2.09103448275863
+trace total,worst,0,-5.849613515021119
+trace total,worst,1,1.309859154929577
+trace total,worst,2,-0.17993079584775074
+trace total,worst,3,-1.2018359420972136
+trace total,worst,4,0.7075819492870465
+trace total,worst,5,-8.897849462365595
+trace total,exposure,0,-72861.0
+trace total,exposure,1,-68720.79999999999
+trace total,exposure,2,-70582.6
+trace total,exposure,3,-78079.4
+trace total,exposure,4,-74938.4
+trace total,exposure,5,-74364.4
+trace total,updates,0,-121.60000000000002
+trace total,updates,1,-157.8
+trace total,updates,2,-133.0
+trace total,updates,3,-128.0
+trace total,updates,4,-146.8
+trace total,updates,5,-120.79999999999995
+trace total,unused_pct,0,19.0
+trace total,unused_pct,1,24.656250000000004
+trace total,unused_pct,2,20.78125
+trace total,unused_pct,3,20.000000000000004
+trace total,unused_pct,4,22.9375
+trace total,unused_pct,5,18.875
+trace total,empty,0,4.4
+trace total,empty,1,5.0
+trace total,empty,2,4.8
+trace total,empty,3,5.4
+trace total,empty,4,5.0
+trace total,empty,5,5.2
+cap ready-blind b=1,f1,0,-3.996579448228772
+cap ready-blind b=1,f1,1,2.1141949557550603
+cap ready-blind b=1,f1,2,-3.7889414738226037
+cap ready-blind b=1,f1,3,-2.667570169224909
+cap ready-blind b=1,f1,4,9.195433511428362
+cap ready-blind b=1,f1,5,0.6374707952430541
+cap ready-blind b=1,bal,0,-8.039393363562617
+cap ready-blind b=1,bal,1,1.0472807100379526
+cap ready-blind b=1,bal,2,-2.8758723449101637
+cap ready-blind b=1,bal,3,-0.56069713611857
+cap ready-blind b=1,bal,4,3.8862703752234182
+cap ready-blind b=1,bal,5,-1.669001644752477
+cap ready-blind b=1,ped,0,15.574468085106385
+cap ready-blind b=1,ped,1,10.654396728016359
+cap ready-blind b=1,ped,2,-0.8219178082191689
+cap ready-blind b=1,ped,3,1.3026819923371562
+cap ready-blind b=1,ped,4,38.58508604206501
+cap ready-blind b=1,ped,5,15.645161290322577
+cap ready-blind b=1,cyc,0,-50.63670411985019
+cap ready-blind b=1,cyc,1,-4.859154929577466
+cap ready-blind b=1,cyc,2,-3.217993079584775
+cap ready-blind b=1,cyc,3,-1.3651877133105828
+cap ready-blind b=1,cyc,4,-33.98692810457516
+cap ready-blind b=1,cyc,5,-17.94871794871795
+cap ready-blind b=1,car,0,10.944055944055933
+cap ready-blind b=1,car,1,-2.6533996683250365
+cap ready-blind b=1,car,2,-4.5877061469265215
+cap ready-blind b=1,car,3,-1.6195856873822976
+cap ready-blind b=1,car,4,7.060653188180424
+cap ready-blind b=1,car,5,-2.7034482758620584
+cap ready-blind b=1,worst,0,0.5587696230775361
+cap ready-blind b=1,worst,1,-1.9155217604193675
+cap ready-blind b=1,worst,2,-1.917808219178082
+cap ready-blind b=1,worst,3,-6.613314503157977
+cap ready-blind b=1,worst,4,1.9607843137254903
+cap ready-blind b=1,worst,5,-0.6960297766749379
+cap ready-blind b=1,f1_mean5,0,-1.6472683429878643
+cap ready-blind b=1,f1_mean5,1,-5.283213441154331
+cap ready-blind b=1,f1_mean5,2,-2.759174909426946
+cap ready-blind b=1,f1_mean5,3,-2.6240437439485262
+cap ready-blind b=1,f1_mean5,4,-1.696368918188682
+cap ready-blind b=1,f1_mean5,5,-3.5021019624356526
+cap ready-blind b=1,bal_mean5,0,-3.633349698087919
+cap ready-blind b=1,bal_mean5,1,-3.3161212285873276
+cap ready-blind b=1,bal_mean5,2,-1.8941415538751798
+cap ready-blind b=1,bal_mean5,3,-2.397553259261187
+cap ready-blind b=1,bal_mean5,4,-2.560299471643752
+cap ready-blind b=1,bal_mean5,5,-3.305839441734882
+cap ready-blind b=1,ped_mean5,0,10.119148936170212
+cap ready-blind b=1,ped_mean5,1,-11.423312883435578
+cap ready-blind b=1,ped_mean5,2,-1.6829745596868833
+cap ready-blind b=1,ped_mean5,3,-7.095785440613021
+cap ready-blind b=1,ped_mean5,4,10.9980879541109
+cap ready-blind b=1,ped_mean5,5,-1.9435483870967687
+cap ready-blind b=1,cyc_mean5,0,-23.131086142322093
+cap ready-blind b=1,cyc_mean5,1,-1.788732394366198
+cap ready-blind b=1,cyc_mean5,2,-3.2318339100346027
+cap ready-blind b=1,cyc_mean5,3,-0.9556313993174079
+cap ready-blind b=1,cyc_mean5,4,-16.47058823529411
+cap ready-blind b=1,cyc_mean5,5,-6.379487179487178
+cap ready-blind b=1,car_mean5,0,2.1118881118881205
+cap ready-blind b=1,car_mean5,1,3.2636815920397737
+cap ready-blind b=1,car_mean5,2,-0.7676161919040538
+cap ready-blind b=1,car_mean5,3,0.858757062146907
+cap ready-blind b=1,car_mean5,4,-2.2083981337480623
+cap ready-blind b=1,car_mean5,5,-1.5944827586206998
+cap ready-blind b=1,worst_mean5,0,-7.343214598772814
+cap ready-blind b=1,worst_mean5,1,-1.0255479708516955
+cap ready-blind b=1,worst_mean5,2,-3.2318339100346027
+cap ready-blind b=1,worst_mean5,3,-5.03545042040982
+cap ready-blind b=1,worst_mean5,4,-9.32888438995738
+cap ready-blind b=1,worst_mean5,5,-7.946526054590569
+cap ready-blind b=1,rounds,0,-11.799999999999997
+cap ready-blind b=1,rounds,1,-15.200000000000003
+cap ready-blind b=1,rounds,2,-12.400000000000006
+cap ready-blind b=1,rounds,3,-9.799999999999997
+cap ready-blind b=1,rounds,4,-13.999999999999993
+cap ready-blind b=1,rounds,5,-10.800000000000004
+cap ready-blind b=1,updates,0,-1.8000000000000114
+cap ready-blind b=1,updates,1,-1.6000000000000227
+cap ready-blind b=1,updates,2,-4.800000000000011
+cap ready-blind b=1,updates,3,-1.0
+cap ready-blind b=1,updates,4,-1.3999999999999773
+cap ready-blind b=1,updates,5,-2.3999999999999773
+cap ready-blind b=1,exposure,0,-2943.2000000000007
+cap ready-blind b=1,exposure,1,-3258.2000000000007
+cap ready-blind b=1,exposure,2,-3463.4000000000015
+cap ready-blind b=1,exposure,3,-3048.2000000000007
+cap ready-blind b=1,exposure,4,-3402.0
+cap ready-blind b=1,exposure,5,-3004.4000000000015
+cap ready-blind b=1,bits_pct,0,-0.44965951982568697
+cap ready-blind b=1,bits_pct,1,-0.39965465582318416
+cap ready-blind b=1,bits_pct,2,-1.1996546558231955
+cap ready-blind b=1,bits_pct,3,-0.24965343982256627
+cap ready-blind b=1,bits_pct,4,-0.3496558718238134
+cap ready-blind b=1,bits_pct,5,-0.5996558718238134
+cap ready-blind b=1,status_pct,0,0.00034548264122286445
+cap ready-blind b=1,status_pct,1,0.000348477677039434
+cap ready-blind b=1,status_pct,2,0.0003513110563616643
+cap ready-blind b=1,status_pct,3,0.0003507887140849394
+cap ready-blind b=1,status_pct,4,0.0003479441022394464
+cap ready-blind b=1,status_pct,5,0.0003486616393658247
+cap ready-blind b=1,all_rounds,0,0.0
+cap ready-blind b=1,all_rounds,1,0.0
+cap ready-blind b=1,all_rounds,2,0.0
+cap ready-blind b=1,all_rounds,3,0.0
+cap ready-blind b=1,all_rounds,4,0.0
+cap ready-blind b=1,all_rounds,5,0.0
+cap ready-blind b=32,f1,0,-3.996579448228772
+cap ready-blind b=32,f1,1,2.1141949557550603
+cap ready-blind b=32,f1,2,-3.7889414738226037
+cap ready-blind b=32,f1,3,-2.667570169224909
+cap ready-blind b=32,f1,4,9.195433511428362
+cap ready-blind b=32,f1,5,0.6374707952430541
+cap ready-blind b=32,bal,0,-8.039393363562617
+cap ready-blind b=32,bal,1,1.0472807100379526
+cap ready-blind b=32,bal,2,-2.8758723449101637
+cap ready-blind b=32,bal,3,-0.56069713611857
+cap ready-blind b=32,bal,4,3.8862703752234182
+cap ready-blind b=32,bal,5,-1.669001644752477
+cap ready-blind b=32,ped,0,15.574468085106385
+cap ready-blind b=32,ped,1,10.654396728016359
+cap ready-blind b=32,ped,2,-0.8219178082191689
+cap ready-blind b=32,ped,3,1.3026819923371562
+cap ready-blind b=32,ped,4,38.58508604206501
+cap ready-blind b=32,ped,5,15.645161290322577
+cap ready-blind b=32,cyc,0,-50.63670411985019
+cap ready-blind b=32,cyc,1,-4.859154929577466
+cap ready-blind b=32,cyc,2,-3.217993079584775
+cap ready-blind b=32,cyc,3,-1.3651877133105828
+cap ready-blind b=32,cyc,4,-33.98692810457516
+cap ready-blind b=32,cyc,5,-17.94871794871795
+cap ready-blind b=32,car,0,10.944055944055933
+cap ready-blind b=32,car,1,-2.6533996683250365
+cap ready-blind b=32,car,2,-4.5877061469265215
+cap ready-blind b=32,car,3,-1.6195856873822976
+cap ready-blind b=32,car,4,7.060653188180424
+cap ready-blind b=32,car,5,-2.7034482758620584
+cap ready-blind b=32,worst,0,0.5587696230775361
+cap ready-blind b=32,worst,1,-1.9155217604193675
+cap ready-blind b=32,worst,2,-1.917808219178082
+cap ready-blind b=32,worst,3,-6.613314503157977
+cap ready-blind b=32,worst,4,1.9607843137254903
+cap ready-blind b=32,worst,5,-0.6960297766749379
+cap ready-blind b=32,f1_mean5,0,-1.6472683429878643
+cap ready-blind b=32,f1_mean5,1,-5.283213441154331
+cap ready-blind b=32,f1_mean5,2,-2.759174909426946
+cap ready-blind b=32,f1_mean5,3,-2.6240437439485262
+cap ready-blind b=32,f1_mean5,4,-1.696368918188682
+cap ready-blind b=32,f1_mean5,5,-3.5021019624356526
+cap ready-blind b=32,bal_mean5,0,-3.633349698087919
+cap ready-blind b=32,bal_mean5,1,-3.3161212285873276
+cap ready-blind b=32,bal_mean5,2,-1.8941415538751798
+cap ready-blind b=32,bal_mean5,3,-2.397553259261187
+cap ready-blind b=32,bal_mean5,4,-2.560299471643752
+cap ready-blind b=32,bal_mean5,5,-3.305839441734882
+cap ready-blind b=32,ped_mean5,0,10.119148936170212
+cap ready-blind b=32,ped_mean5,1,-11.423312883435578
+cap ready-blind b=32,ped_mean5,2,-1.6829745596868833
+cap ready-blind b=32,ped_mean5,3,-7.095785440613021
+cap ready-blind b=32,ped_mean5,4,10.9980879541109
+cap ready-blind b=32,ped_mean5,5,-1.9435483870967687
+cap ready-blind b=32,cyc_mean5,0,-23.131086142322093
+cap ready-blind b=32,cyc_mean5,1,-1.788732394366198
+cap ready-blind b=32,cyc_mean5,2,-3.2318339100346027
+cap ready-blind b=32,cyc_mean5,3,-0.9556313993174079
+cap ready-blind b=32,cyc_mean5,4,-16.47058823529411
+cap ready-blind b=32,cyc_mean5,5,-6.379487179487178
+cap ready-blind b=32,car_mean5,0,2.1118881118881205
+cap ready-blind b=32,car_mean5,1,3.2636815920397737
+cap ready-blind b=32,car_mean5,2,-0.7676161919040538
+cap ready-blind b=32,car_mean5,3,0.858757062146907
+cap ready-blind b=32,car_mean5,4,-2.2083981337480623
+cap ready-blind b=32,car_mean5,5,-1.5944827586206998
+cap ready-blind b=32,worst_mean5,0,-7.343214598772814
+cap ready-blind b=32,worst_mean5,1,-1.0255479708516955
+cap ready-blind b=32,worst_mean5,2,-3.2318339100346027
+cap ready-blind b=32,worst_mean5,3,-5.03545042040982
+cap ready-blind b=32,worst_mean5,4,-9.32888438995738
+cap ready-blind b=32,worst_mean5,5,-7.946526054590569
+cap ready-blind b=32,rounds,0,-11.799999999999997
+cap ready-blind b=32,rounds,1,-15.200000000000003
+cap ready-blind b=32,rounds,2,-12.400000000000006
+cap ready-blind b=32,rounds,3,-9.799999999999997
+cap ready-blind b=32,rounds,4,-13.999999999999993
+cap ready-blind b=32,rounds,5,-10.800000000000004
+cap ready-blind b=32,updates,0,-1.8000000000000114
+cap ready-blind b=32,updates,1,-1.6000000000000227
+cap ready-blind b=32,updates,2,-4.800000000000011
+cap ready-blind b=32,updates,3,-1.0
+cap ready-blind b=32,updates,4,-1.3999999999999773
+cap ready-blind b=32,updates,5,-2.3999999999999773
+cap ready-blind b=32,exposure,0,-2943.2000000000007
+cap ready-blind b=32,exposure,1,-3258.2000000000007
+cap ready-blind b=32,exposure,2,-3463.4000000000015
+cap ready-blind b=32,exposure,3,-3048.2000000000007
+cap ready-blind b=32,exposure,4,-3402.0
+cap ready-blind b=32,exposure,5,-3004.4000000000015
+cap ready-blind b=32,bits_pct,0,-0.4391046344215681
+cap ready-blind b=32,bits_pct,1,-0.38894898634188735
+cap ready-blind b=32,bits_pct,2,-1.1889489863418703
+cap ready-blind b=32,bits_pct,3,-0.23891007432196432
+cap ready-blind b=32,bits_pct,4,-0.33898789836180754
+cap ready-blind b=32,bits_pct,5,-0.5889878983617933
+cap ready-blind b=32,status_pct,0,0.01105426054571838
+cap ready-blind b=32,status_pct,1,0.011150080986318553
+cap ready-blind b=32,status_pct,2,0.011240729453278251
+cap ready-blind b=32,status_pct,3,0.011224018066504592
+cap ready-blind b=32,status_pct,4,0.011133010306402152
+cap ready-blind b=32,status_pct,5,0.011155966596083741
+cap ready-blind b=32,all_rounds,0,0.0
+cap ready-blind b=32,all_rounds,1,0.0
+cap ready-blind b=32,all_rounds,2,0.0
+cap ready-blind b=32,all_rounds,3,0.0
+cap ready-blind b=32,all_rounds,4,0.0
+cap ready-blind b=32,all_rounds,5,0.0
+cap ready-blind b=128,f1,0,-3.996579448228772
+cap ready-blind b=128,f1,1,2.1141949557550603
+cap ready-blind b=128,f1,2,-3.7889414738226037
+cap ready-blind b=128,f1,3,-2.667570169224909
+cap ready-blind b=128,f1,4,9.195433511428362
+cap ready-blind b=128,f1,5,0.6374707952430541
+cap ready-blind b=128,bal,0,-8.039393363562617
+cap ready-blind b=128,bal,1,1.0472807100379526
+cap ready-blind b=128,bal,2,-2.8758723449101637
+cap ready-blind b=128,bal,3,-0.56069713611857
+cap ready-blind b=128,bal,4,3.8862703752234182
+cap ready-blind b=128,bal,5,-1.669001644752477
+cap ready-blind b=128,ped,0,15.574468085106385
+cap ready-blind b=128,ped,1,10.654396728016359
+cap ready-blind b=128,ped,2,-0.8219178082191689
+cap ready-blind b=128,ped,3,1.3026819923371562
+cap ready-blind b=128,ped,4,38.58508604206501
+cap ready-blind b=128,ped,5,15.645161290322577
+cap ready-blind b=128,cyc,0,-50.63670411985019
+cap ready-blind b=128,cyc,1,-4.859154929577466
+cap ready-blind b=128,cyc,2,-3.217993079584775
+cap ready-blind b=128,cyc,3,-1.3651877133105828
+cap ready-blind b=128,cyc,4,-33.98692810457516
+cap ready-blind b=128,cyc,5,-17.94871794871795
+cap ready-blind b=128,car,0,10.944055944055933
+cap ready-blind b=128,car,1,-2.6533996683250365
+cap ready-blind b=128,car,2,-4.5877061469265215
+cap ready-blind b=128,car,3,-1.6195856873822976
+cap ready-blind b=128,car,4,7.060653188180424
+cap ready-blind b=128,car,5,-2.7034482758620584
+cap ready-blind b=128,worst,0,0.5587696230775361
+cap ready-blind b=128,worst,1,-1.9155217604193675
+cap ready-blind b=128,worst,2,-1.917808219178082
+cap ready-blind b=128,worst,3,-6.613314503157977
+cap ready-blind b=128,worst,4,1.9607843137254903
+cap ready-blind b=128,worst,5,-0.6960297766749379
+cap ready-blind b=128,f1_mean5,0,-1.6472683429878643
+cap ready-blind b=128,f1_mean5,1,-5.283213441154331
+cap ready-blind b=128,f1_mean5,2,-2.759174909426946
+cap ready-blind b=128,f1_mean5,3,-2.6240437439485262
+cap ready-blind b=128,f1_mean5,4,-1.696368918188682
+cap ready-blind b=128,f1_mean5,5,-3.5021019624356526
+cap ready-blind b=128,bal_mean5,0,-3.633349698087919
+cap ready-blind b=128,bal_mean5,1,-3.3161212285873276
+cap ready-blind b=128,bal_mean5,2,-1.8941415538751798
+cap ready-blind b=128,bal_mean5,3,-2.397553259261187
+cap ready-blind b=128,bal_mean5,4,-2.560299471643752
+cap ready-blind b=128,bal_mean5,5,-3.305839441734882
+cap ready-blind b=128,ped_mean5,0,10.119148936170212
+cap ready-blind b=128,ped_mean5,1,-11.423312883435578
+cap ready-blind b=128,ped_mean5,2,-1.6829745596868833
+cap ready-blind b=128,ped_mean5,3,-7.095785440613021
+cap ready-blind b=128,ped_mean5,4,10.9980879541109
+cap ready-blind b=128,ped_mean5,5,-1.9435483870967687
+cap ready-blind b=128,cyc_mean5,0,-23.131086142322093
+cap ready-blind b=128,cyc_mean5,1,-1.788732394366198
+cap ready-blind b=128,cyc_mean5,2,-3.2318339100346027
+cap ready-blind b=128,cyc_mean5,3,-0.9556313993174079
+cap ready-blind b=128,cyc_mean5,4,-16.47058823529411
+cap ready-blind b=128,cyc_mean5,5,-6.379487179487178
+cap ready-blind b=128,car_mean5,0,2.1118881118881205
+cap ready-blind b=128,car_mean5,1,3.2636815920397737
+cap ready-blind b=128,car_mean5,2,-0.7676161919040538
+cap ready-blind b=128,car_mean5,3,0.858757062146907
+cap ready-blind b=128,car_mean5,4,-2.2083981337480623
+cap ready-blind b=128,car_mean5,5,-1.5944827586206998
+cap ready-blind b=128,worst_mean5,0,-7.343214598772814
+cap ready-blind b=128,worst_mean5,1,-1.0255479708516955
+cap ready-blind b=128,worst_mean5,2,-3.2318339100346027
+cap ready-blind b=128,worst_mean5,3,-5.03545042040982
+cap ready-blind b=128,worst_mean5,4,-9.32888438995738
+cap ready-blind b=128,worst_mean5,5,-7.946526054590569
+cap ready-blind b=128,rounds,0,-11.799999999999997
+cap ready-blind b=128,rounds,1,-15.200000000000003
+cap ready-blind b=128,rounds,2,-12.400000000000006
+cap ready-blind b=128,rounds,3,-9.799999999999997
+cap ready-blind b=128,rounds,4,-13.999999999999993
+cap ready-blind b=128,rounds,5,-10.800000000000004
+cap ready-blind b=128,updates,0,-1.8000000000000114
+cap ready-blind b=128,updates,1,-1.6000000000000227
+cap ready-blind b=128,updates,2,-4.800000000000011
+cap ready-blind b=128,updates,3,-1.0
+cap ready-blind b=128,updates,4,-1.3999999999999773
+cap ready-blind b=128,updates,5,-2.3999999999999773
+cap ready-blind b=128,exposure,0,-2943.2000000000007
+cap ready-blind b=128,exposure,1,-3258.2000000000007
+cap ready-blind b=128,exposure,2,-3463.4000000000015
+cap ready-blind b=128,exposure,3,-3048.2000000000007
+cap ready-blind b=128,exposure,4,-3402.0
+cap ready-blind b=128,exposure,5,-3004.4000000000015
+cap ready-blind b=128,bits_pct,0,-0.4064185376862923
+cap ready-blind b=128,bits_pct,1,-0.35579594536753234
+cap ready-blind b=128,bits_pct,2,-1.1557959453675295
+cap ready-blind b=128,bits_pct,3,-0.20564029728781463
+cap ready-blind b=128,bits_pct,4,-0.3059515934472046
+cap ready-blind b=128,bits_pct,5,-0.5559515934472046
+cap ready-blind b=128,status_pct,0,0.044202382622416075
+cap ready-blind b=128,status_pct,1,0.04458540807362262
+cap ready-blind b=128,status_pct,2,0.04494775843291107
+cap ready-blind b=128,status_pct,3,0.044880957030280784
+cap ready-blind b=128,status_pct,4,0.04451717132495893
+cap ready-blind b=128,status_pct,5,0.04460893584695607
+cap ready-blind b=128,all_rounds,0,0.0
+cap ready-blind b=128,all_rounds,1,0.0
+cap ready-blind b=128,all_rounds,2,0.0
+cap ready-blind b=128,all_rounds,3,0.0
+cap ready-blind b=128,all_rounds,4,0.0
+cap ready-blind b=128,all_rounds,5,0.0

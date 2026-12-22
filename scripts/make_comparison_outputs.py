@@ -426,8 +426,8 @@ def baseline_table(macros):
     EXT_C = ["fed_cb", "fed_ldam", "fed_la", "fed_focal", "fed_gdro"]
     EXT_S = ["fed_overlap", "ipw_trimmed"]
     L = ["\\begin{table}[t]", "\\centering",
-         "\\caption{Final Performance of the Compared Corrections "
-         "(\\%, Mean of Twenty Paired Seeds)}",
+         "\\caption{Final performance of the compared corrections on the main split "
+         "(\\%, mean of twenty paired seeds).}",
          "\\label{tab:baselines}",
          "\\renewcommand{\\arraystretch}{1.08}", "\\footnotesize",
          "\\setlength{\\tabcolsep}{3.1pt}",
@@ -795,17 +795,19 @@ def attribution_figure(out):
     wdt = 0.24
     xs = np.arange(len(groups))
     for j, (rlab, kw, cl) in enumerate(regimes):
-        vals = []
+        vals, err = [], []
         for _, ma, mb in groups:
             if kw is None:
                 ua, ub = UNG[(ma, mb)]
-                dm, _, n = paired(ua, ub, "f1", kwa=dict(e=1.0),
+                dm, dh, n = paired(ua, ub, "f1", kwa=dict(e=1.0),
                                   kwb=dict(e=1.0))
             else:
-                dm, _, n = paired(ma, mb, "f1",
+                dm, dh, n = paired(ma, mb, "f1",
                                   kwa=dict(e=1.0, **kw), kwb=dict(e=1.0, **kw))
             vals.append(dm if n else np.nan)
-        ax.bar(xs + (j - 1) * wdt, vals, wdt * 0.9, color=cl, label=rlab)
+            err.append(dh if n else np.nan)
+        ax.bar(xs + (j - 1) * wdt, vals, wdt * 0.9, color=cl, label=rlab, yerr=err,
+               error_kw=dict(elinewidth=0.8, capsize=2.2, ecolor="0.15"))
     ax.set_xticks(xs)
     ax.set_xticklabels([g[0] for g in groups], fontsize=7.4)
     ax.set_ylabel("Paired macro-F1 gain (pts)")
@@ -1066,20 +1068,21 @@ def physics_table(macros):
         if m != m:
             return "--"
         s = "^{\\ast}" if (h == h and abs(m) > h) else ""
-        return f"${m:+.2f}\\pm{h:.2f}{s}$"
+        n = 3 if s and f"{abs(m):.2f}" == f"{h:.2f}" else 2   # an interval that barely excludes zero needs the extra digit
+        return f"${m:+.{n}f}\\pm{h:.{n}f}{s}$"
 
     hdr = ("\\begin{table}[t]\n\\centering\n"
-           "\\caption{Paired Macro-F1 Contrasts Under Both Detection Models "
-           "(Points; $^{\\ast}$: 95\\% Interval Excludes Zero)}\n"
+           "\\caption{Paired macro-F1 contrasts under both detection models on the main split "
+           "(points, seeds 101--120; $^{\\ast}$: unadjusted 95\\% interval excludes zero).}\n"
            "\\label{tab:physics}\n"
            "\\renewcommand{\\arraystretch}{1.05}\n\\footnotesize\n"
            "\\setlength{\\tabcolsep}{4pt}\n"
            "\\begin{tabular}{@{}l c r r@{}}\n\\toprule\n"
            "\\textbf{Contrast} & $\\eta$ & "
-           "\\begin{tabular}[b]{@{}c@{}}\\textbf{dB ring}\\\\"
-           "\\textbf{Swerling~0}\\end{tabular} & "
-           "\\begin{tabular}[b]{@{}c@{}}\\textbf{CA-CFAR}\\\\"
-           "\\textbf{Swerling~1}\\end{tabular} \\\\\n"
+           "\\begin{tabular}[b]{@{}c@{}}\\textbf{Default}\\\\"
+           "\\textbf{detector}\\end{tabular} & "
+           "\\begin{tabular}[b]{@{}c@{}}\\textbf{Guarded}\\\\"
+           "\\textbf{Rayleigh}\\end{tabular} \\\\\n"
            "\\midrule\n")
     ROWS = [("ClassAvg $-$ CE", "DCaCe"),
             ("DC-Fed $-$ ClassAvg", "DDcCa"),

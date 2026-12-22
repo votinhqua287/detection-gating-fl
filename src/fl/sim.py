@@ -103,6 +103,21 @@ class SimConfig:
     eta_het: bool = False  # each vehicle redraws eta every 20 rounds, log-uniform on [1/3, 3]
     permute: str = ''      # '' informative | 'client' | 'fleet': who receives which p
     buf_oracle: bool = False
+    schedule: str = "uniform"  # 'uniform': invite m vehicles blindly | 'eligible_uniform': vehicles first report readiness
+    id_swap: bool = False  # train on a fixed within-vehicle bijection of the buffered crop ids (trace-matched control)
+
+
+def eligible_uniform(invited, eligible, m, rng):
+    """Grant up to m uplink slots among vehicles that report enough samples.
+    Ready vehicles of the blind invitation keep their place and order, spare
+    slots are filled uniformly from the other ready vehicles, so the granted
+    set is uniform over the ready ones."""
+    ready = set(int(k) for k in eligible)
+    keep = [int(k) for k in invited if int(k) in ready]
+    pool = np.array(sorted(ready - set(keep)), dtype=int)
+    n = min(m - len(keep), len(pool))
+    fill = rng.choice(pool, size=n, replace=False).tolist() if n > 0 else []
+    return np.array(keep + fill, dtype=int)
 
 
 def dirichlet_partition(labels, ids, V, alpha, rng):
@@ -350,6 +365,13 @@ def run_federated(store, cfg: SimConfig, seed: int) -> dict:
     p_gate = detection_probability_eta(cfg.eta0, g_all, dp)
     r_gate = np.asarray(cfg.rho_cls, float)[y_all] if cfg.rho_cls else np.full(N_all, max(cfg.rho, 0.0))
     ever = np.zeros(N_all, bool)
+    assert cfg.schedule in ("uniform", "eligible_uniform"), cfg.schedule
+    assert cfg.schedule == "uniform" or not cfg.fresh_only, "readiness is defined on the buffer"
+    swap = np.arange(N_all)
+    if cfg.id_swap:
+        for k_, pk in enumerate(parts):
+            pk = np.asarray(pk, int)
+            swap[pk] = np.random.default_rng([seed, 8500, k_]).permutation(pk)
     g_gate = g_all.copy()   # under permutation the whole return statistic changes hands
     pmiss = np.ones(N_all)
     if cfg.permute:
@@ -372,7 +394,7 @@ def run_federated(store, cfg: SimConfig, seed: int) -> dict:
                cand_rb=np.zeros(3), admit_rb=np.zeros(3),
                phat_abs_err=[], n_trained=[], skipped_clients=0,
                local_fit=[], n_params=n_params, fa_admitted=0,
-               val_f1=[], val_balacc=[])
+               val_f1=[], val_balacc=[], rounds=[])
 
     for t in range(cfg.num_rounds):
         adm_t, cand_t = 0, 0
@@ -449,6 +471,11 @@ def run_federated(store, cfg: SimConfig, seed: int) -> dict:
 
         rs = np.random.default_rng([seed, 900, t])
         participants = rs.choice(V, size=m, replace=False)
+        invited = participants.tolist()
+        elig = [k for k in range(V) if len(buffers[k]) >= cfg.min_local]
+        if cfg.schedule == "eligible_uniform":
+            participants = eligible_uniform(participants, elig, m, np.random.default_rng([seed, 950, t]))
+        sent, steps = [], []
 
         states, counts, ess_l, wmax_l, ntr = [], [], [], [], []
         fit_l = []
@@ -472,7 +499,7 @@ def run_federated(store, cfg: SimConfig, seed: int) -> dict:
                 sub = rt.choice(len(ids), size=cfg.max_local, replace=False)
                 ids, pt, ph = ids[sub], pt[sub], ph[sub]
                 yfa_buf = yfa_buf[sub]
-            xb, yb = store.batch(ids.tolist())
+            xb, yb = store.batch(swap[ids].tolist())
             if p_fa_win > 0.0 and (yfa_buf >= 0).any():
                 yb = yb.clone()
                 m_fa = yfa_buf >= 0
@@ -499,9 +526,13 @@ def run_federated(store, cfg: SimConfig, seed: int) -> dict:
             ess_l.append(effective_sample_size(wn) / len(wn))
             wmax_l.append(float(wn.max()))
             ntr.append(len(ids))
+            sent.append(int(k))
+            steps.append(cfg.local_epochs * -(-len(ids) // cfg.batch_size))
 
         if states:
             fedavg(model, states, counts)
+        log["rounds"].append(dict(eligible=elig, invited=invited, granted=[int(k) for k in participants],
+                                  sent=sent, n=list(ntr), sgd_steps=steps))
 
         pred, ce_c = per_class_ce(model, Xte, Yte, device)
         log["f1"].append(macro_f1(Yte_np, pred, nc))

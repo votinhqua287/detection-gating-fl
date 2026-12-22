@@ -1,8 +1,9 @@
 # Detection-gating losses in federated automotive-radar learning
 
-Code and run outputs for the paper "System-Level Attribution of Detection-Gating
-Losses in Federated Automotive-Radar Perception" by Thuan Van Le, Nam Van Dinh
-and Ngoc-Thanh Nguyen.
+Code and run outputs for the paper "Detection Gating in Federated Automotive-Radar
+Perception: Training Volume, Vehicle Participation, and Class Recall" by Thuan Van
+Le, Nam Van Dinh and Ngoc-Thanh Nguyen. Version 1.0.0 of this archive carries an
+earlier title of the same paper.
 
 In federated learning on radar data, a vehicle only trains on the objects its
 detector finds. The code simulates this and separates the loss of accuracy into
@@ -40,7 +41,8 @@ environment variable `CARRADA_CROPS` to its path.
     persistence/   runs and analyses with persistent misses, cross-validation,
                    varying operating factor; their outputs in persistence/out/
     results/grid/  stored outputs of the main grid
-    data_splits/   sequence names of the six cross-validation folds
+    results/revision/  raw logs and analysis of the follow-up experiments
+    data_splits/   sequence names of the main split and of the six cross-validation folds
     tests/         unit tests
 
 Only the stored runs that the generators and analyses read are included.
@@ -56,7 +58,8 @@ The flow diagram of the paper is a drawing and is not produced by the code
 |---|---|---|
 | Missingness figure (S2), `numbers_sensors.tex` | `scripts/make_base_outputs.py` | `python scripts/make_base_outputs.py` |
 | Tables of compared corrections and detection models, mechanism figure (V1), gain figure (V3), `numbers_v2.tex` | `scripts/make_comparison_outputs.py` | `python scripts/make_comparison_outputs.py` |
-| Attribution and persistence tables, `numbers_v3.tex` | `scripts/make_attribution_outputs.py` | `python scripts/make_attribution_outputs.py` |
+| Attribution, persistence, participation and Holm tables, `numbers_v3.tex` | `scripts/make_attribution_outputs.py` | `python scripts/make_attribution_outputs.py` |
+| Scheduling and detector follow-up tables, `numbers_v4.tex` | `scripts/analyze_followup.py` | see "Follow-up experiments" |
 | Headroom from the gated models | `persistence/analyze5.py` | `python persistence/analyze5.py` |
 | Loss decomposition under measured persistence (printed) | `persistence/analyze4.py` | `python persistence/analyze4.py` |
 | Headroom and posterior stability | `scripts/posterior_stability.py` | `python scripts/posterior_stability.py` |
@@ -80,13 +83,14 @@ The crops are needed (see Data). No training is run.
 
 The first three write to `outputs/` (or to the folder in `OUTPUT_DIR`), in this
 order. Files there that are not listed in the table above are extra
-diagnostics. The table captions come out in title case.
+diagnostics.
 
 Checks:
 
     python tests/test_sim_core.py
     python persistence/check.py
     python persistence/check5.py
+    python tests/test_followup.py
 
 The analysis scripts of the table write their JSON file in `results/grid/`
 again. Keep a copy of the stored files, in particular for these two:
@@ -118,6 +122,23 @@ there are several thousand runs.
 The number of processes of the `persistence/` runs is set by the environment
 variable `NP` (default 4). Group G15 of the grid needs group G15A followed by
 `scripts/select_baseline_hparams.py`.
+
+## Follow-up experiments
+
+Three experiments were added after the original results were known: an uplink
+schedule with a readiness flag (A), the volume and selection attribution with the
+guarded Rayleigh detector (B), and a trace-matched composition control (C). The
+protocol, with arms, seeds and the uplink cap, is in `results/revision/protocol.md`.
+The runner reads the crops, skips a stored run only if its configuration, code and
+crop file have the same hash, and never overwrites one.
+
+    python scripts/run_followup.py smoke --out results/revision/raw --workers 4
+    python scripts/run_followup.py A_cv B_main A_main B_cv C_cv C_main --out results/revision/raw --workers 12
+    python scripts/check_followup.py results/revision/raw --csv results/revision/reproduction_check.csv
+    python scripts/analyze_followup.py results/revision/raw results/revision/analysis
+
+The check compares the repeated baseline runs with the original logs and tests the
+bookkeeping of every round. The analysis trains nothing.
 
 ## nuScenes measurement
 

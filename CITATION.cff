@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper and this repository."
 type: software
-title: "Code and run outputs for \"System-Level Attribution of Detection-Gating Losses in Federated Automotive-Radar Perception\""
-version: 1.0.0
+title: "Code and run outputs for \"Detection Gating in Federated Automotive-Radar Perception: Training Volume, Vehicle Participation, and Class Recall\""
+version: 1.1.0
 license: MIT
 authors:
 - family-names: "Le"
