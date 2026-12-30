@@ -1,0 +1,6 @@
+22 runs, 36930 boxes. Columns: CA-CFAR along range (paper), OS-CFAR, CA-CFAR along Doppler
+pedestrian boxes  14712 | without a detection (%) [1.4 1.2 0.6] | empty window with a detection (%) [23.8 24.3 53.3]
+cyclist    boxes   9979 | without a detection (%) [0.4 0.4 0.1] | empty window with a detection (%) [32.6 34.3 67.8]
+car        boxes  12239 | without a detection (%) [0. 0. 0.] | empty window with a detection (%) [68.6 67.7 89.3]
+false alarms per cell, |speed| > 5 m/s and over 2 m from every label: [0.00073 0.0007  0.00053]
+Paper: at most 1.4% of the boxes of any class, empty windows 24 to 69%

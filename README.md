@@ -9,7 +9,8 @@ In federated learning on radar data, a vehicle only trains on the objects its
 detector finds. The code simulates this and separates the loss of accuracy into
 the part due to fewer detected samples (volume) and the part due to which
 samples are detected (selection). It also measures on nuScenes how long radar
-misses of the same target persist.
+misses of the same target persist, and checks on raw UWCR recordings how often a
+CFAR detector misses a labeled object at short range.
 
 ## Requirements
 
@@ -20,11 +21,12 @@ only). The figures use the Times New Roman font if it is installed.
 
 ## Data
 
-No dataset content is included. Both datasets are obtained from their
-providers and come under the providers' own terms.
+No recordings are included. The datasets are obtained from their providers and
+come under the providers' own terms.
 
 * CARRADA: https://github.com/valeoai/carrada_dataset
 * nuScenes (trainval metadata and radar blobs): https://www.nuscenes.org
+* UWCR raw ADC data (X. Gao et al., CC BY 4.0): https://doi.org/10.21227/xm40-jx59
 
 Build the CARRADA target crops once, from the repository root. `<CARRADA dir>`
 is the folder that holds the sequence folders.
@@ -42,6 +44,7 @@ environment variable `CARRADA_CROPS` to its path.
                    varying operating factor; their outputs in persistence/out/
     results/grid/  stored outputs of the main grid
     results/revision/  raw logs and analysis of the follow-up experiments
+    uwcr/          short-range check on raw UWCR recordings; its output in uwcr/out/
     data_splits/   sequence names of the main split and of the six cross-validation folds
     tests/         unit tests
 
@@ -70,6 +73,7 @@ The flow diagram of the paper is a drawing and is not produced by the code
 | Baseline hyperparameters | `scripts/select_baseline_hparams.py` | `python scripts/select_baseline_hparams.py` |
 | nuScenes persistence of misses | `scripts/measure_miss_persistence.py` | see below |
 | Effect of the 125-point limit of the radar list | `scripts/check_point_limit.py` | see below |
+| Missed boxes on UWCR (Conclusion) | `uwcr/uwcr_report.py` | `python uwcr/uwcr_report.py uwcr/out/screen.npz` |
 
 ## Rebuild numbers and figures from the included run outputs
 
@@ -91,6 +95,7 @@ Checks:
     python persistence/check.py
     python persistence/check5.py
     python tests/test_followup.py
+    python tests/test_uwcr.py
 
 The analysis scripts of the table write their JSON file in `results/grid/`
 again. Keep a copy of the stored files, in particular for these two:
@@ -162,14 +167,46 @@ Use `hit1` instead of `hit0.5` for the 1 m margin. The 125-point check:
 
 Create the `outputs/` folder first if it does not exist.
 
+## UWCR check
+
+`uwcr/out/screen.npz` holds one row per labeled box, `uwcr/out/report.txt` the
+summary that the paper quotes. The docstring of `uwcr/uwcr_screen.py` gives the
+detectors, the association window and the columns. To repeat it from the
+recordings (`<dir>` is an existing folder with about 25 GB free):
+
+    python uwcr/uwcr_index.py <dir>/index.csv
+    python uwcr/uwcr_fetch.py <dir>/index.csv <dir> text_labels
+    python uwcr/uwcr_labels.py <dir>
+    python uwcr/uwcr_fetch.py <dir>/index.csv <dir> radar_raw_frame
+    python uwcr/uwcr_derive.py <dir>
+    python uwcr/uwcr_derive.py <dir> --check
+    python uwcr/uwcr_screen.py <dir> outputs/screen.npz
+    python uwcr/uwcr_report.py outputs/screen.npz
+
+The first two scripts read only the needed parts of the archive that the dataset
+authors link in their README, so the camera images are not downloaded. After the
+check, the folders `radar_raw_frame` can be deleted, because the last two steps
+read only `derived/` and `labels.npz`. Two conventions that the dataset does not
+state, the frame offset of the runs of 2019-04-09 and the sign of the Doppler
+phase of the second transmitter, are tested by `uwcr/uwcr_calibrate.py`.
+The offsets in use follow the file order. On the two runs tested, the best offset lies
+about two frames (0.07 s) away, and moving all runs by that amount leaves the
+quoted numbers unchanged.
+
+The labels extend to 24 m and come from cameras. The association window is wide,
+and an empty window often contains a detection, so some missed boxes can count as
+detected. The report gives both rates.
+
 ## Licence
 
-MIT, see `LICENSE`.
+The code is under the MIT licence, see `LICENSE`. `uwcr/out/screen.npz` is derived
+from the UWCR labels and recordings (CC BY 4.0, X. Gao, G. Xing, Y. Luo, S. Roy and
+H. Liu, https://doi.org/10.21227/xm40-jx59).
 
 ## How to cite
 
 Please cite the paper and this repository.
 
-    T. V. Le, N. V. Dinh, and N.-T. Nguyen, "System-Level Attribution of
-    Detection-Gating Losses in Federated Automotive-Radar Perception," 2026.
-    Code repository, version 1.0.0.
+    T. V. Le, N. V. Dinh, and N.-T. Nguyen, "Code and run outputs for
+    'Detection Gating in Federated Automotive-Radar Perception: Training Volume,
+    Vehicle Participation, and Class Recall'," Zenodo, version 1.2.0, 2026.
